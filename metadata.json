@@ -1,0 +1,6 @@
+{
+  "name": "Parla",
+  "description": "Real-time conversational language partner with everyday cultural scenarios and gentle post-session phrasing tips.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
